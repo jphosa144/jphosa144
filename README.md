@@ -1,4 +1,5 @@
 ## Hi there 👋
+I am learning cybersecurity and seek to grow my knownledge of the field
 
 <!--
 **jphosa144/jphosa144** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
